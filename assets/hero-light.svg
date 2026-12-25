@@ -1,0 +1,349 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="212" viewBox="0 0 860 212" fill="none" role="img" aria-label="Miles GitHub thermal profile header">
+<defs>
+  <radialGradient id="heroGlow-light" cx="78%" cy="46%" r="52%">
+    <stop offset="0%" stop-color="#2da44e" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#2da44e" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="accentBar-light" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#40c463" stop-opacity="0"/>
+    <stop offset="30%" stop-color="#40c463" stop-opacity="0.85"/>
+    <stop offset="72%" stop-color="#216e39" stop-opacity="0.95"/>
+    <stop offset="100%" stop-color="#216e39" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="cardClip-light"><rect x="0.5" y="0.5" width="859" height="211" rx="14"/></clipPath>
+</defs>
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Helvetica, Arial, sans-serif; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  @keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.45; transform: scale(0.86); } }
+  @keyframes cellGlow { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
+  .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulseDot 2.8s ease-in-out infinite; }
+  .hot-a { animation: cellGlow 3.6s ease-in-out infinite; }
+  .hot-b { animation: cellGlow 4.4s ease-in-out 1.2s infinite; }
+  .hot-c { animation: cellGlow 5.1s ease-in-out 0.6s infinite; }
+</style>
+<g clip-path="url(#cardClip-light)">
+  <rect x="0.5" y="0.5" width="859" height="211" rx="14" fill="#ffffff"/>
+  <rect x="0" y="0" width="860" height="2.5" fill="url(#accentBar-light)"/>
+  <rect x="0.5" y="0.5" width="859" height="211" rx="14" fill="url(#heroGlow-light)"/>
+  <circle cx="520" cy="20" r="1.15" fill="#d8dee4" opacity="0.01"/>
+  <circle cx="520" cy="38" r="1.15" fill="#d8dee4" opacity="0.03"/>
+  <circle cx="520" cy="56" r="1.15" fill="#d8dee4" opacity="0.05"/>
+  <circle cx="520" cy="74" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="520" cy="92" r="1.15" fill="#d8dee4" opacity="0.08"/>
+  <circle cx="520" cy="110" r="1.15" fill="#d8dee4" opacity="0.08"/>
+  <circle cx="520" cy="128" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="520" cy="146" r="1.15" fill="#d8dee4" opacity="0.05"/>
+  <circle cx="520" cy="164" r="1.15" fill="#d8dee4" opacity="0.04"/>
+  <circle cx="520" cy="182" r="1.15" fill="#d8dee4" opacity="0.01"/>
+  <circle cx="538" cy="20" r="1.15" fill="#d8dee4" opacity="0.02"/>
+  <circle cx="538" cy="38" r="1.15" fill="#d8dee4" opacity="0.05"/>
+  <circle cx="538" cy="56" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="538" cy="74" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="538" cy="92" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="538" cy="110" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="538" cy="128" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="538" cy="146" r="1.15" fill="#d8dee4" opacity="0.08"/>
+  <circle cx="538" cy="164" r="1.15" fill="#d8dee4" opacity="0.05"/>
+  <circle cx="538" cy="182" r="1.15" fill="#d8dee4" opacity="0.03"/>
+  <circle cx="556" cy="20" r="1.15" fill="#d8dee4" opacity="0.04"/>
+  <circle cx="556" cy="38" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="556" cy="56" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="556" cy="74" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="556" cy="92" r="1.15" fill="#d8dee4" opacity="0.12"/>
+  <circle cx="556" cy="110" r="1.15" fill="#d8dee4" opacity="0.12"/>
+  <circle cx="556" cy="128" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="556" cy="146" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="556" cy="164" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="556" cy="182" r="1.15" fill="#d8dee4" opacity="0.04"/>
+  <circle cx="574" cy="20" r="1.15" fill="#d8dee4" opacity="0.06"/>
+  <circle cx="574" cy="38" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="574" cy="56" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="574" cy="74" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="574" cy="92" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="574" cy="110" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="574" cy="128" r="1.15" fill="#d8dee4" opacity="0.14"/>
+  <circle cx="574" cy="146" r="1.15" fill="#d8dee4" opacity="0.12"/>
+  <circle cx="574" cy="164" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="574" cy="182" r="1.15" fill="#d8dee4" opacity="0.06"/>
+  <circle cx="592" cy="20" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="592" cy="38" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="592" cy="56" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="592" cy="74" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="592" cy="92" r="1.15" fill="#d8dee4" opacity="0.17"/>
+  <circle cx="592" cy="110" r="1.15" fill="#d8dee4" opacity="0.17"/>
+  <circle cx="592" cy="128" r="1.15" fill="#d8dee4" opacity="0.16"/>
+  <circle cx="592" cy="146" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="592" cy="164" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="592" cy="182" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="610" cy="20" r="1.15" fill="#d8dee4" opacity="0.08"/>
+  <circle cx="610" cy="38" r="1.15" fill="#d8dee4" opacity="0.12"/>
+  <circle cx="610" cy="56" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="610" cy="74" r="1.15" fill="#d8dee4" opacity="0.18"/>
+  <circle cx="610" cy="92" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="610" cy="110" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="610" cy="128" r="1.15" fill="#d8dee4" opacity="0.18"/>
+  <circle cx="610" cy="146" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="610" cy="164" r="1.15" fill="#d8dee4" opacity="0.12"/>
+  <circle cx="610" cy="182" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="628" cy="20" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="628" cy="38" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="628" cy="56" r="1.15" fill="#d8dee4" opacity="0.16"/>
+  <circle cx="628" cy="74" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="628" cy="92" r="1.15" fill="#d8dee4" opacity="0.21"/>
+  <circle cx="628" cy="110" r="1.15" fill="#d8dee4" opacity="0.21"/>
+  <circle cx="628" cy="128" r="1.15" fill="#d8dee4" opacity="0.20"/>
+  <circle cx="628" cy="146" r="1.15" fill="#d8dee4" opacity="0.17"/>
+  <circle cx="628" cy="164" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="628" cy="182" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="646" cy="20" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="646" cy="38" r="1.15" fill="#d8dee4" opacity="0.14"/>
+  <circle cx="646" cy="56" r="1.15" fill="#d8dee4" opacity="0.18"/>
+  <circle cx="646" cy="74" r="1.15" fill="#d8dee4" opacity="0.21"/>
+  <circle cx="646" cy="92" r="1.15" fill="#d8dee4" opacity="0.24"/>
+  <circle cx="646" cy="110" r="1.15" fill="#d8dee4" opacity="0.24"/>
+  <circle cx="646" cy="128" r="1.15" fill="#d8dee4" opacity="0.21"/>
+  <circle cx="646" cy="146" r="1.15" fill="#d8dee4" opacity="0.18"/>
+  <circle cx="646" cy="164" r="1.15" fill="#d8dee4" opacity="0.14"/>
+  <circle cx="646" cy="182" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="664" cy="20" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="664" cy="38" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="664" cy="56" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="664" cy="74" r="1.15" fill="#d8dee4" opacity="0.22"/>
+  <circle cx="664" cy="92" r="1.15" fill="#d8dee4" opacity="0.26"/>
+  <circle cx="664" cy="110" r="1.15" fill="#d8dee4" opacity="0.26"/>
+  <circle cx="664" cy="128" r="1.15" fill="#d8dee4" opacity="0.23"/>
+  <circle cx="664" cy="146" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="664" cy="164" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="664" cy="182" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="682" cy="20" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="682" cy="38" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="682" cy="56" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="682" cy="74" r="1.15" fill="#d8dee4" opacity="0.23"/>
+  <circle cx="682" cy="92" r="1.15" fill="#d8dee4" opacity="0.27"/>
+  <circle cx="682" cy="110" r="1.15" fill="#d8dee4" opacity="0.28"/>
+  <circle cx="682" cy="128" r="1.15" fill="#d8dee4" opacity="0.24"/>
+  <circle cx="682" cy="146" r="1.15" fill="#d8dee4" opacity="0.20"/>
+  <circle cx="682" cy="164" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="682" cy="182" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="700" cy="20" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="700" cy="38" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="700" cy="56" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="700" cy="74" r="1.15" fill="#d8dee4" opacity="0.23"/>
+  <circle cx="700" cy="92" r="1.15" fill="#d8dee4" opacity="0.27"/>
+  <circle cx="700" cy="110" r="1.15" fill="#d8dee4" opacity="0.27"/>
+  <circle cx="700" cy="128" r="1.15" fill="#d8dee4" opacity="0.24"/>
+  <circle cx="700" cy="146" r="1.15" fill="#d8dee4" opacity="0.20"/>
+  <circle cx="700" cy="164" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="700" cy="182" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="718" cy="20" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="718" cy="38" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="718" cy="56" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="718" cy="74" r="1.15" fill="#d8dee4" opacity="0.22"/>
+  <circle cx="718" cy="92" r="1.15" fill="#d8dee4" opacity="0.25"/>
+  <circle cx="718" cy="110" r="1.15" fill="#d8dee4" opacity="0.26"/>
+  <circle cx="718" cy="128" r="1.15" fill="#d8dee4" opacity="0.23"/>
+  <circle cx="718" cy="146" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="718" cy="164" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="718" cy="182" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="736" cy="20" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="736" cy="38" r="1.15" fill="#d8dee4" opacity="0.14"/>
+  <circle cx="736" cy="56" r="1.15" fill="#d8dee4" opacity="0.18"/>
+  <circle cx="736" cy="74" r="1.15" fill="#d8dee4" opacity="0.21"/>
+  <circle cx="736" cy="92" r="1.15" fill="#d8dee4" opacity="0.23"/>
+  <circle cx="736" cy="110" r="1.15" fill="#d8dee4" opacity="0.23"/>
+  <circle cx="736" cy="128" r="1.15" fill="#d8dee4" opacity="0.21"/>
+  <circle cx="736" cy="146" r="1.15" fill="#d8dee4" opacity="0.18"/>
+  <circle cx="736" cy="164" r="1.15" fill="#d8dee4" opacity="0.14"/>
+  <circle cx="736" cy="182" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="754" cy="20" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="754" cy="38" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="754" cy="56" r="1.15" fill="#d8dee4" opacity="0.16"/>
+  <circle cx="754" cy="74" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="754" cy="92" r="1.15" fill="#d8dee4" opacity="0.21"/>
+  <circle cx="754" cy="110" r="1.15" fill="#d8dee4" opacity="0.21"/>
+  <circle cx="754" cy="128" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="754" cy="146" r="1.15" fill="#d8dee4" opacity="0.17"/>
+  <circle cx="754" cy="164" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="754" cy="182" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="772" cy="20" r="1.15" fill="#d8dee4" opacity="0.08"/>
+  <circle cx="772" cy="38" r="1.15" fill="#d8dee4" opacity="0.12"/>
+  <circle cx="772" cy="56" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="772" cy="74" r="1.15" fill="#d8dee4" opacity="0.17"/>
+  <circle cx="772" cy="92" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="772" cy="110" r="1.15" fill="#d8dee4" opacity="0.19"/>
+  <circle cx="772" cy="128" r="1.15" fill="#d8dee4" opacity="0.18"/>
+  <circle cx="772" cy="146" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="772" cy="164" r="1.15" fill="#d8dee4" opacity="0.12"/>
+  <circle cx="772" cy="182" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="790" cy="20" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="790" cy="38" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="790" cy="56" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="790" cy="74" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="790" cy="92" r="1.15" fill="#d8dee4" opacity="0.17"/>
+  <circle cx="790" cy="110" r="1.15" fill="#d8dee4" opacity="0.17"/>
+  <circle cx="790" cy="128" r="1.15" fill="#d8dee4" opacity="0.15"/>
+  <circle cx="790" cy="146" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="790" cy="164" r="1.15" fill="#d8dee4" opacity="0.10"/>
+  <circle cx="790" cy="182" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="808" cy="20" r="1.15" fill="#d8dee4" opacity="0.05"/>
+  <circle cx="808" cy="38" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="808" cy="56" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="808" cy="74" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="808" cy="92" r="1.15" fill="#d8dee4" opacity="0.14"/>
+  <circle cx="808" cy="110" r="1.15" fill="#d8dee4" opacity="0.14"/>
+  <circle cx="808" cy="128" r="1.15" fill="#d8dee4" opacity="0.13"/>
+  <circle cx="808" cy="146" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="808" cy="164" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="808" cy="182" r="1.15" fill="#d8dee4" opacity="0.06"/>
+  <circle cx="826" cy="20" r="1.15" fill="#d8dee4" opacity="0.04"/>
+  <circle cx="826" cy="38" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="826" cy="56" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="826" cy="74" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="826" cy="92" r="1.15" fill="#d8dee4" opacity="0.12"/>
+  <circle cx="826" cy="110" r="1.15" fill="#d8dee4" opacity="0.12"/>
+  <circle cx="826" cy="128" r="1.15" fill="#d8dee4" opacity="0.11"/>
+  <circle cx="826" cy="146" r="1.15" fill="#d8dee4" opacity="0.09"/>
+  <circle cx="826" cy="164" r="1.15" fill="#d8dee4" opacity="0.07"/>
+  <circle cx="826" cy="182" r="1.15" fill="#d8dee4" opacity="0.04"/>
+  <circle class="pulse-dot" cx="38" cy="39" r="4" fill="#1a7f37"/>
+  <text x="50" y="43" class="mono" font-size="11.5" font-weight="500" letter-spacing="0.08em" fill="#6e7781">@GZ2z2z · UTC+8 · THERMAL PROFILE</text>
+  <text x="34" y="88" class="sans" font-size="40" font-weight="700" letter-spacing="-0.03em" fill="#1f2328">Miles</text>
+  <text x="36" y="116" class="sans" font-size="14" font-weight="500" fill="#57606a">Embedded systems &amp; software engineer.</text>
+  <text x="36" y="137" class="sans" font-size="13.5" font-weight="400" fill="#6e7781">Firmware in C · Practical tooling in Python, TypeScript &amp; Rust.</text>
+  <rect x="36.0" y="158" width="36.0" height="24" rx="6" fill="#f3f6f8" stroke="#d0d7de" stroke-width="1"/>
+  <text x="54.0" y="174" class="mono" font-size="11" font-weight="500" text-anchor="middle" fill="#24292f">C</text>
+  <rect x="79.0" y="158" width="63.6" height="24" rx="6" fill="#f3f6f8" stroke="#d0d7de" stroke-width="1"/>
+  <text x="110.8" y="174" class="mono" font-size="11" font-weight="500" text-anchor="middle" fill="#24292f">Python</text>
+  <rect x="149.6" y="158" width="94.0" height="24" rx="6" fill="#f3f6f8" stroke="#d0d7de" stroke-width="1"/>
+  <text x="196.6" y="174" class="mono" font-size="11" font-weight="500" text-anchor="middle" fill="#24292f">TypeScript</text>
+  <rect x="250.6" y="158" width="48.4" height="24" rx="6" fill="#f3f6f8" stroke="#d0d7de" stroke-width="1"/>
+  <text x="274.8" y="174" class="mono" font-size="11" font-weight="500" text-anchor="middle" fill="#24292f">Rust</text>
+  <rect x="306.0" y="158" width="36.0" height="24" rx="6" fill="#f3f6f8" stroke="#d0d7de" stroke-width="1"/>
+  <text x="324.0" y="174" class="mono" font-size="11" font-weight="500" text-anchor="middle" fill="#24292f">C#</text>
+  <rect x="349.0" y="158" width="40.8" height="24" rx="6" fill="#f3f6f8" stroke="#d0d7de" stroke-width="1"/>
+  <text x="369.4" y="174" class="mono" font-size="11" font-weight="500" text-anchor="middle" fill="#24292f">Vue</text>
+  <rect x="540" y="24" width="290" height="164" rx="11" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" opacity="0.96"/>
+  <text x="557" y="47" class="mono" font-size="10.2" font-weight="600" letter-spacing="0.08em" fill="#6e7781">RECENT 16 WEEKS</text>
+  <text x="813" y="47" class="mono" font-size="10.2" font-weight="600" text-anchor="end" fill="#1a7f37">213 / yr</text>
+  <rect x="562.5" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-06: 0</title></rect>
+  <rect x="562.5" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-07: 0</title></rect>
+  <rect x="562.5" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-08: 0</title></rect>
+  <rect x="562.5" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-09: 0</title></rect>
+  <rect x="562.5" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-10: 0</title></rect>
+  <rect x="562.5" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-09-11: 4</title></rect>
+  <rect x="562.5" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-09-12: 1</title></rect>
+  <rect x="578.1" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-13: 0</title></rect>
+  <rect x="578.1" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-09-14: 1</title></rect>
+  <rect x="578.1" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-09-15: 1</title></rect>
+  <rect x="578.1" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-09-16: 3</title></rect>
+  <rect x="578.1" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-09-17: 2</title></rect>
+  <rect x="578.1" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-18: 0</title></rect>
+  <rect x="578.1" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-19: 0</title></rect>
+  <rect x="593.7" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-20: 0</title></rect>
+  <rect x="593.7" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-21: 0</title></rect>
+  <rect x="593.7" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-22: 0</title></rect>
+  <rect x="593.7" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-23: 0</title></rect>
+  <rect x="593.7" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-24: 0</title></rect>
+  <rect x="593.7" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-25: 0</title></rect>
+  <rect x="593.7" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-26: 0</title></rect>
+  <rect x="609.3" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-09-27: 2</title></rect>
+  <rect x="609.3" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-28: 0</title></rect>
+  <rect x="609.3" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-29: 0</title></rect>
+  <rect x="609.3" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-30: 0</title></rect>
+  <rect x="609.3" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-01: 0</title></rect>
+  <rect x="609.3" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-02: 0</title></rect>
+  <rect x="609.3" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-03: 0</title></rect>
+  <rect x="624.9" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-04: 0</title></rect>
+  <rect x="624.9" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-05: 0</title></rect>
+  <rect x="624.9" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-06: 0</title></rect>
+  <rect x="624.9" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-07: 0</title></rect>
+  <rect x="624.9" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-08: 0</title></rect>
+  <rect x="624.9" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-09: 0</title></rect>
+  <rect x="624.9" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-10: 0</title></rect>
+  <rect x="640.5" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-11: 0</title></rect>
+  <rect x="640.5" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-12: 0</title></rect>
+  <rect x="640.5" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-13: 0</title></rect>
+  <rect x="640.5" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-14: 0</title></rect>
+  <rect x="640.5" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-15: 0</title></rect>
+  <rect x="640.5" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-16: 0</title></rect>
+  <rect x="640.5" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-17: 0</title></rect>
+  <rect x="656.1" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-18: 0</title></rect>
+  <rect x="656.1" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-19: 0</title></rect>
+  <rect x="656.1" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-20: 0</title></rect>
+  <rect x="656.1" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-21: 0</title></rect>
+  <rect x="656.1" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-22: 0</title></rect>
+  <rect x="656.1" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-23: 0</title></rect>
+  <rect x="656.1" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-24: 0</title></rect>
+  <rect x="671.7" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-25: 0</title></rect>
+  <rect x="671.7" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-26: 0</title></rect>
+  <rect x="671.7" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-27: 0</title></rect>
+  <rect class="hot-b" x="671.7" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#30a14e"><title>2026-10-28: 15</title></rect>
+  <rect x="671.7" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-29: 0</title></rect>
+  <rect x="671.7" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-10-30: 2</title></rect>
+  <rect x="671.7" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-10-31: 0</title></rect>
+  <rect x="687.3" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-01: 0</title></rect>
+  <rect x="687.3" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-02: 0</title></rect>
+  <rect x="687.3" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-03: 0</title></rect>
+  <rect x="687.3" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-04: 0</title></rect>
+  <rect x="687.3" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-05: 0</title></rect>
+  <rect x="687.3" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-06: 0</title></rect>
+  <rect x="687.3" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-07: 0</title></rect>
+  <rect x="702.9" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-08: 0</title></rect>
+  <rect x="702.9" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#40c463"><title>2026-11-09: 8</title></rect>
+  <rect x="702.9" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-10: 0</title></rect>
+  <rect x="702.9" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-11: 0</title></rect>
+  <rect x="702.9" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-12: 0</title></rect>
+  <rect x="702.9" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-13: 0</title></rect>
+  <rect x="702.9" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-14: 0</title></rect>
+  <rect x="718.5" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-15: 0</title></rect>
+  <rect x="718.5" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-16: 0</title></rect>
+  <rect x="718.5" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-17: 0</title></rect>
+  <rect x="718.5" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-18: 0</title></rect>
+  <rect x="718.5" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-19: 0</title></rect>
+  <rect x="718.5" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#40c463"><title>2026-11-20: 10</title></rect>
+  <rect x="718.5" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-21: 0</title></rect>
+  <rect x="734.1" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-22: 0</title></rect>
+  <rect x="734.1" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-23: 0</title></rect>
+  <rect x="734.1" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-24: 0</title></rect>
+  <rect x="734.1" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-11-25: 2</title></rect>
+  <rect x="734.1" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-26: 0</title></rect>
+  <rect x="734.1" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-11-27: 1</title></rect>
+  <rect x="734.1" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-28: 0</title></rect>
+  <rect x="749.7" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-29: 0</title></rect>
+  <rect x="749.7" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-11-30: 0</title></rect>
+  <rect x="749.7" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-01: 1</title></rect>
+  <rect x="749.7" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-12-02: 0</title></rect>
+  <rect class="hot-b" x="749.7" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#30a14e"><title>2026-12-03: 13</title></rect>
+  <rect x="749.7" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#40c463"><title>2026-12-04: 7</title></rect>
+  <rect x="749.7" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-05: 6</title></rect>
+  <rect x="765.3" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-06: 1</title></rect>
+  <rect class="hot-c" x="765.3" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#216e39"><title>2026-12-07: 25</title></rect>
+  <rect x="765.3" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-08: 2</title></rect>
+  <rect x="765.3" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-09: 2</title></rect>
+  <rect x="765.3" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#40c463"><title>2026-12-10: 10</title></rect>
+  <rect x="765.3" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-11: 1</title></rect>
+  <rect x="765.3" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-12: 2</title></rect>
+  <rect x="780.9" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-12-13: 0</title></rect>
+  <rect x="780.9" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-14: 2</title></rect>
+  <rect x="780.9" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-12-15: 0</title></rect>
+  <rect x="780.9" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-16: 1</title></rect>
+  <rect x="780.9" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-17: 3</title></rect>
+  <rect x="780.9" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-18: 2</title></rect>
+  <rect x="780.9" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-19: 1</title></rect>
+  <rect x="796.5" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-12-20: 0</title></rect>
+  <rect x="796.5" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#40c463"><title>2026-12-21: 9</title></rect>
+  <rect x="796.5" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#40c463"><title>2026-12-22: 9</title></rect>
+  <rect class="hot-a" x="796.5" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#30a14e"><title>2026-12-23: 14</title></rect>
+  <rect x="796.5" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-24: 5</title></rect>
+  <rect x="796.5" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-25: 4</title></rect>
+  <rect x="796.5" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"></rect>
+  <text x="557" y="177" class="mono" font-size="9.6" fill="#6e7781">PEAK 25 · DEC 7</text>
+  <rect x="757.0" y="169" width="8.5" height="8.5" rx="2" fill="#e7edf3"/>
+  <rect x="768.5" y="169" width="8.5" height="8.5" rx="2" fill="#9be9a8"/>
+  <rect x="780.0" y="169" width="8.5" height="8.5" rx="2" fill="#40c463"/>
+  <rect x="791.5" y="169" width="8.5" height="8.5" rx="2" fill="#30a14e"/>
+  <rect x="803.0" y="169" width="8.5" height="8.5" rx="2" fill="#216e39"/>
+</g>
+<rect x="0.5" y="0.5" width="859" height="211" rx="14" stroke="#d8dee4" stroke-width="1"/>
+</svg>

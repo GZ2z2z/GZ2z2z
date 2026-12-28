@@ -225,7 +225,7 @@
   <text x="369.4" y="174" class="mono" font-size="11" font-weight="500" text-anchor="middle" fill="#24292f">Vue</text>
   <rect x="540" y="24" width="290" height="164" rx="11" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1" opacity="0.96"/>
   <text x="557" y="47" class="mono" font-size="10.2" font-weight="600" letter-spacing="0.08em" fill="#6e7781">RECENT 16 WEEKS</text>
-  <text x="813" y="47" class="mono" font-size="10.2" font-weight="600" text-anchor="end" fill="#1a7f37">263 / yr</text>
+  <text x="813" y="47" class="mono" font-size="10.2" font-weight="600" text-anchor="end" fill="#1a7f37">278 / yr</text>
   <rect x="562.5" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"><title>2026-09-13: 0</title></rect>
   <rect x="562.5" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-09-14: 1</title></rect>
   <rect x="562.5" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-09-15: 1</title></rect>
@@ -331,8 +331,8 @@
   <rect x="780.9" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-24: 5</title></rect>
   <rect x="780.9" y="136.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-25: 8</title></rect>
   <rect class="hot-c" x="780.9" y="151.6" width="11.0" height="11.0" rx="2.6" fill="#216e39"><title>2026-12-26: 49</title></rect>
-  <rect x="796.5" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-27: 3</title></rect>
-  <rect x="796.5" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"></rect>
+  <rect x="796.5" y="58.0" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-27: 7</title></rect>
+  <rect x="796.5" y="73.6" width="11.0" height="11.0" rx="2.6" fill="#9be9a8"><title>2026-12-28: 11</title></rect>
   <rect x="796.5" y="89.2" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"></rect>
   <rect x="796.5" y="104.8" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"></rect>
   <rect x="796.5" y="120.4" width="11.0" height="11.0" rx="2.6" fill="#e7edf3"></rect>

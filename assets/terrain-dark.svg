@@ -16,7 +16,7 @@
   <rect x="0.5" y="0.5" width="859" height="391" rx="14" fill="#0d1117"/>
   <rect x="0.5" y="0.5" width="859" height="391" rx="14" fill="url(#terrainGlow-dark)"/>
   <text x="30" y="34" class="mono" font-size="11" font-weight="600" letter-spacing="0.09em" fill="#6e7681">3D CONTRIBUTION TERRAIN</text>
-  <text x="30" y="53" class="sans" font-size="13.5" font-weight="500" fill="#9aa6b2">Dec 2025 — Dec 2026 · Isometric heat elevation</text>
+  <text x="30" y="53" class="sans" font-size="13.5" font-weight="500" fill="#9aa6b2">Dec 2025 — Jan 2027 · Isometric heat elevation</text>
   <text x="704" y="38" class="mono" font-size="9.8" text-anchor="end" fill="#6e7681">COOL</text>
   <rect x="712" y="29" width="10" height="10" rx="2.4" fill="#1b222c"/>
   <rect x="726" y="29" width="10" height="10" rx="2.4" fill="#0e4429"/>
@@ -40,6 +40,7 @@
   <text x="529.8" y="325.2" class="mono" font-size="9.6" text-anchor="middle" fill="#6e7681">Oct</text>
   <text x="590.6" y="338.9" class="mono" font-size="9.6" text-anchor="middle" fill="#6e7681">Nov</text>
   <text x="639.2" y="349.9" class="mono" font-size="9.6" text-anchor="middle" fill="#6e7681">Dec</text>
+  <text x="687.8" y="360.9" class="mono" font-size="9.6" text-anchor="middle" fill="#6e7681">Jan</text>
   <g>
     <title>2025-12-28: 0 contributions</title>
     <polygon points="139.6,120.1 148.6,122.1 148.6,124.7 139.6,122.7" fill="#161d27"/>
@@ -2284,11 +2285,11 @@
     <polyline points="666.5,293.5 675.5,295.6 684.0,288.5" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="0.7"/>
   </g>
   <g>
-    <title>2026-12-31: 3 contributions</title>
-    <polygon points="725.8,279.8 734.8,281.8 734.8,306.1 725.8,304.1" fill="#0f472a"/>
-    <polygon points="734.8,281.8 743.2,274.7 743.2,299.0 734.8,306.1" fill="#0a331e"/>
-    <polygon points="734.2,272.7 743.2,274.7 734.8,281.8 725.8,279.8" fill="#156139"/>
-    <polyline points="725.8,279.8 734.8,281.8 743.2,274.7" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="0.7"/>
+    <title>2026-12-31: 5 contributions</title>
+    <polygon points="725.8,275.3 734.8,277.3 734.8,306.1 725.8,304.1" fill="#0e6b34"/>
+    <polygon points="734.8,277.3 743.2,270.2 743.2,299.0 734.8,306.1" fill="#094e25"/>
+    <polygon points="734.2,268.2 743.2,270.2 734.8,277.3 725.8,275.3" fill="#168e46"/>
+    <polyline points="725.8,275.3 734.8,277.3 743.2,270.2" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="0.7"/>
   </g>
   <g>
     <title>2026-12-25: 8 contributions</title>
@@ -2303,6 +2304,12 @@
     <polygon points="687.7,302.0 696.1,294.9 696.1,312.7 687.7,319.8" fill="#0a331e"/>
     <polygon points="687.1,292.8 696.1,294.9 687.7,302.0 678.7,300.0" fill="#156139"/>
     <polyline points="678.7,300.0 687.7,302.0 696.1,294.9" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="0.7"/>
+  </g>
+  <g>
+    <title>2027-01-01: 0 contributions</title>
+    <polygon points="714.4,311.1 723.4,313.1 723.4,315.7 714.4,313.7" fill="#161d27"/>
+    <polygon points="723.4,313.1 731.8,306.0 731.8,308.6 723.4,315.7" fill="#11161f"/>
+    <polygon points="722.8,304.0 731.8,306.0 723.4,313.1 714.4,311.1" fill="#1c2430"/>
   </g>
   <g>
     <title>2026-12-26: 49 contributions</title>

@@ -19,7 +19,7 @@
   <rect x="436.0" y="20" width="194.0" height="74" rx="10" fill="#f6f8fa" stroke="#e5eaef" stroke-width="1"/>
   <text x="452.0" y="41" class="mono" font-size="9.8" font-weight="600" letter-spacing="0.08em" fill="#6e7781">LONGEST STREAK</text>
   <text x="452.0" y="69" class="sans" font-size="25" font-weight="700" letter-spacing="-0.02em" fill="#1a7f37">10d</text>
-  <text x="452.0" y="84" class="mono" font-size="9.8" fill="#6e7781">current streak: 1d</text>
+  <text x="452.0" y="84" class="mono" font-size="9.8" fill="#6e7781">current streak: 0d</text>
   <rect x="642.0" y="20" width="194.0" height="74" rx="10" fill="#f6f8fa" stroke="#e5eaef" stroke-width="1"/>
   <text x="658.0" y="41" class="mono" font-size="9.8" font-weight="600" letter-spacing="0.08em" fill="#6e7781">PEAK OUTPUT</text>
   <text x="658.0" y="69" class="sans" font-size="25" font-weight="700" letter-spacing="-0.02em" fill="#1f2328">49</text>
@@ -172,7 +172,7 @@
   <rect x="590" y="233.2" width="196" height="8.5" rx="3" fill="#e7edf3"/>
   <rect x="590" y="233.2" width="34.6" height="8.5" rx="3" fill="#9be9a8"/>
   <text x="818" y="240.7" class="mono" font-size="9.6" text-anchor="end" fill="#6e7781">12</text>
-  <text x="26" y="273" class="mono" font-size="9.5" fill="#6e7781">DATA · 2027-01-01 · ANONYMIZED CALENDAR</text>
+  <text x="26" y="273" class="mono" font-size="9.5" fill="#6e7781">DATA · 2027-01-02 · ANONYMIZED CALENDAR</text>
   <text x="834" y="273" class="mono" font-size="9.5" text-anchor="end" fill="#6e7781">AUTO-UPDATED DAILY VIA GITHUB ACTIONS</text>
 </g>
 <rect x="0.5" y="0.5" width="859" height="285" rx="14" stroke="#d8dee4" stroke-width="1"/>
